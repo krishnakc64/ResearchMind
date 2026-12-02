@@ -1,0 +1,9 @@
+paper_id,title,authors,year,category,arxiv_id,pdf_path,source_url
+P001,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,Patrick Lewis et al.,2020,RAG,2005.11401,documents\P001.pdf,https://arxiv.org/abs/2005.11401
+P002,Lost in the Middle: How Language Models Use Long Contexts,Nelson F. Liu et al.,2023,LLM Context,2307.03172,documents\P002.pdf,https://arxiv.org/abs/2307.03172
+P003,"Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",Akari Asai et al.,2023,RAG,2310.11511,documents\P003.pdf,https://arxiv.org/abs/2310.11511
+P004,Corrective Retrieval Augmented Generation,Zhiying Xiong et al.,2024,RAG,2401.15884,documents\P004.pdf,https://arxiv.org/abs/2401.15884
+P005,A Survey on Retrieval-Augmented Text Generation for Large Language Models,Yizheng Huang and Jimmy Huang,2024,RAG Survey,2404.10981,documents\P005.pdf,https://arxiv.org/abs/2404.10981
+P006,Retrieval-Augmented Generation for AI-Generated Content: A Survey,Penghao Zhao et al.,2024,RAG Survey,2402.19473,documents\P006.pdf,https://arxiv.org/abs/2402.19473
+P007,RAGCHECKER: A Fine-grained Framework for Diagnosing Retrieval-Augmented Generation,Dongyu Ru et al.,2024,RAG Evaluation,2408.08067,documents\P007.pdf,https://arxiv.org/abs/2408.08067
+P008,Improving Text Embeddings with Large Language Models,Liang Wang et al.,2024,Embeddings,2401.00368,documents\P008.pdf,https://arxiv.org/abs/2401.00368
