@@ -4,9 +4,9 @@
 
 ## Introduction
 
-ResearchMind is a project I developed as part of my Generative AI coursework. Reading multiple research papers and finding the required information can take a lot of time, especially when different papers discuss similar topics using different methods. The main idea behind this project is to make this process easier by developing an application where users can ask research questions and receive answers along with supporting evidence from scientific papers.
+ResearchMind is a project we developed as part of my Generative AI coursework. Reading multiple research papers and finding the required information can take a lot of time, especially when different papers discuss similar topics using different methods. The main idea behind this project is to make this process easier by developing an application where users can ask research questions and receive answers along with supporting evidence from scientific papers.
 
-The project uses Retrieval-Augmented Generation (RAG) to retrieve relevant information before generating an answer. I used the Qwen3 4B language model through Ollama to run the application locally without depending on paid APIs. The user interface is developed using Streamlit, which allows users to interact with the system and explore the retrieved research sources.
+The project uses Retrieval-Augmented Generation (RAG) to retrieve relevant information before generating an answer. we used the Qwen3 4B language model through Ollama to run the application locally without depending on paid APIs. The user interface is developed using Streamlit, which allows users to interact with the system and explore the retrieved research sources.
 
 ## Project Objectives
 
@@ -534,7 +534,7 @@ I also worked on connecting the different components, including PDF processing, 
 
 ## Future Improvements
 
-In the future, I would like to improve this project by adding more features and increasing the size of the research paper collection.
+In the future, we would like to improve this project by adding more features and increasing the size of the research paper collection.
 
 Some possible improvements include:
 
@@ -551,11 +551,11 @@ Some possible improvements include:
 
 ## Learning Outcomes
 
-Through this project, I gained practical experience in developing a Retrieval-Augmented Generation application using Python.
+Through this project, we gained practical experience in developing a Retrieval-Augmented Generation application using Python.
 
-I learned how to extract and process information from PDF documents, generate text embeddings, perform semantic similarity search and connect retrieved information to a local language model.
+we learned how to extract and process information from PDF documents, generate text embeddings, perform semantic similarity search and connect retrieved information to a local language model.
 
-The project also helped me understand the importance of data preprocessing, prompt engineering, retrieval quality and source verification when developing applications using large language models.
+The project also helped us understand the importance of data preprocessing, prompt engineering, retrieval quality and source verification when developing applications using large language models.
 
 ## Conclusion
 
@@ -567,6 +567,9 @@ Developing this project helped me understand how different Generative AI technol
 
 ## Author
 
+Krishna chaitanya reddy kuncham (MA25056)
+
+Sandeep naidu penta (PV38057)
 
 Master's in Professional Studies - Data Science
 
@@ -578,6 +581,6 @@ GitHub: https://github.com/krishnakc64
 
 This project was developed as part of my Generative AI coursework at the University of Maryland, Baltimore County.
 
-I would like to acknowledge the researchers and developers behind the scientific research papers, FAISS, Sentence Transformers, Ollama, Qwen3, PyMuPDF and Streamlit, which made the development of this project possible.
+We would like to acknowledge the researchers and developers behind the scientific research papers, FAISS, Sentence Transformers, Ollama, Qwen3, PyMuPDF and Streamlit, which made the development of this project possible.
 
 This project is developed for academic and educational purposes.
