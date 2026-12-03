@@ -567,15 +567,13 @@ Developing this project helped me understand how different Generative AI technol
 
 ## Author
 
-Krishna chaitanya reddy kuncham (MA25056)
+1. **Krishna Chaitanya Reddy Kuncham** (MA25056) – [GitHub Profile](https://github.com/krishnakc64)
 
-Sandeep naidu penta (PV38057)
+2. **Sandeep Naidu Penta** (PV38057) – [GitHub Profile](https://github.com/sandeepnaidupenta)
 
 Master's in Professional Studies - Data Science
 
 University of Maryland, Baltimore County (UMBC)
-
-GitHub: https://github.com/krishnakc64
 
 ## Acknowledgements
 
